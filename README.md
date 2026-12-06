@@ -1,4 +1,4 @@
-# UK Rail Data Platform using Python, AWS, Snowflake and DBT
+# 🚆🛤️🐍❄️ - UK Rail Data Platform using Python, AWS, Snowflake and DBT
 
 ### Documentation
 
